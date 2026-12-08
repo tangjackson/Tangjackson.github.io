@@ -19,6 +19,7 @@
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
         <a href="#publications">Publications</a>
         <a href="#education">Education</a>
         <a href="blog/index.html">Blog</a>
@@ -45,7 +46,7 @@
               · Advisors: <a href="https://www-users.cse.umn.edu/~zhzhang/" target="_blank">Zhi-Li Zhang</a> &amp; <a href="https://ali-anwar.github.io/" target="_blank">Ali Anwar</a>
             </p>
             <p class="hero-bio">
-              I am a third-year Ph.D. student in Computer Science at UMN. My research focuses on <strong>alignment and post-training for vision-language and multimodal foundation models</strong>, as well as <strong>agents for scientific discovery and agentic systems</strong>. I study how to improve multimodal reasoning and alignment, and build agents that combine reasoning, planning, and tool use to support scientific discovery.
+              I am a third-year Ph.D. student in Computer Science at UMN. My research focuses on <strong>agentic applications for scientific discovery</strong> and <strong>memory and evaluation for long-horizon agent systems</strong>, building on my work in <strong>multimodal reasoning and post-training alignment</strong>. I build agents that combine reasoning, planning, and tool use to carry out scientific workflows, and study how such agents keep and use memory, and how to evaluate them, over long, multi-step tasks.
             </p>
             <div class="hero-links">
               <a href="mailto:jathon.tang@gmail.com" class="link-badge">
@@ -73,41 +74,57 @@
     <!-- Research Interests -->
     <section class="section" id="research">
       <div class="container">
-        <h2 class="section-title">Research — LLM Systems &amp; Infrastructure</h2>
-        <p class="section-subtext">I study the full system stack that makes LLMs fast, scalable, and deployable — from GPU kernels to distributed networking.</p>
+        <h2 class="section-title">Research Focus</h2>
+        <p class="section-subtext">I build LLM agents for scientific discovery and study the memory and evaluation that long-horizon agent systems need, grounded in multimodal reasoning and post-training.</p>
         <div class="interest-grid">
           <div class="interest-card">
+            <div class="interest-icon">🔬</div>
+            <h3>Agentic Applications for Scientific Discovery</h3>
+            <p>Agents that combine reasoning, planning, and domain tools such as simulators, measurement data, and analysis code to carry out scientific workflows, starting with wireless science.</p>
+          </div>
+          <div class="interest-card">
+            <div class="interest-icon">🧠</div>
+            <h3>Memory &amp; Evaluation for Long-Horizon Agents</h3>
+            <p>How agents store, retrieve, and update memory across long, multi-step tasks, and evaluation protocols that test whether they stay correct and consistent as the horizon grows.</p>
+          </div>
+          <div class="interest-card">
             <div class="interest-icon">⚡</div>
-            <h3>Multi-modal</h3>
-            <p>Multimodal learning and reasoning across vision, language, and code; developing datasets and evaluation protocols for precise chart understanding and editing.</p>
+            <h3>Multimodal Reasoning</h3>
+            <p>Reasoning across vision, language, and code; datasets and evaluation protocols for precise chart understanding and editing.</p>
           </div>
           <div class="interest-card">
             <div class="interest-icon">🎯</div>
             <h3>Post-Training &amp; Alignment</h3>
-            <p>Scalable RLHF and multi-value alignment systems; designing robust post-training pipelines that integrate multiple alignment objectives.</p>
-          </div>
-          <div class="interest-card">
-            <div class="interest-icon">🌐</div>
-            <h3>AI Networking &amp; Collective Comms</h3>
-            <p>RDMA/RoCE testbeds, congestion and tail-latency measurement, NCCL/Gloo profiling, and NS-3 simulations for distributed LLM workloads.</p>
-          </div>
-          <div class="interest-card">
-            <div class="interest-icon">🔧</div>
-            <h3>Agents for Scientific Discovery &amp; Agentic Systems</h3>
-            <p>Building agentic systems that combine reasoning, planning, and tool use to support scientific discovery through iterative experimentation and feedback.</p>
+            <p>Scalable RLHF and multi-value alignment systems; robust post-training pipelines that integrate multiple alignment objectives.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Current Work -->
-    <section class="section section-alt">
+    <!-- Current Projects -->
+    <section class="section section-alt" id="projects">
       <div class="container">
-        <h2 class="section-title">Current Work</h2>
-        <ul class="work-list">
-          <li><strong>Multimodal learning &amp; reasoning:</strong> Connecting visual understanding, natural-language instructions, and code to enable precise chart editing; developing datasets and evaluation protocols through ChartRevise.</li>
-          <li><strong>Agents for scientific discovery:</strong> Exploring AI agents that support scientific reasoning, experiment planning, and iterative discovery through tool use and feedback.</li>
-        </ul>
+        <h2 class="section-title">Current Projects</h2>
+        <div class="project-grid">
+          <div class="project-card">
+            <div class="project-status">Ongoing</div>
+            <h3>Long-Horizon Chart Editing</h3>
+            <p>Extends ChartRevise from single edits to long sequences of dependent chart edits. Studies how vision-language agents track chart state across many turns, and how to verify that each edit lands without undoing earlier ones.</p>
+            <div class="project-tags"><span>Multimodal</span><span>Long-horizon</span><span>Evaluation</span></div>
+          </div>
+          <div class="project-card">
+            <div class="project-status">Ongoing</div>
+            <h3>Long-Horizon Agent Systems</h3>
+            <p>Memory and evaluation for agents that run long, multi-step tasks: how agents store, retrieve, and revise what they learn along the way, and benchmarks that measure whether they stay reliable as tasks grow longer.</p>
+            <div class="project-tags"><span>Agent memory</span><span>Evaluation</span><span>Agentic systems</span></div>
+          </div>
+          <div class="project-card">
+            <div class="project-status">Ongoing</div>
+            <h3>Agents for Wireless Science</h3>
+            <p>LLM agents that use wireless-domain tools such as simulators, measurement data, and analysis code to plan experiments, run them, and interpret the results, as a testbed for agentic scientific discovery.</p>
+            <div class="project-tags"><span>AI for science</span><span>Wireless</span><span>Tool use</span></div>
+          </div>
+        </div>
       </div>
     </section>
 
